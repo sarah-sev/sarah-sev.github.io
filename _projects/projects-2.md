@@ -21,7 +21,7 @@ Neat examples
 - Reed Griffin (barrier)
 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
- <img src='/files/griffin.gif' width=250/>
+ <img src='/files/griffin_1.gif' width=250/>
  <img src='/files/griffin_avg.png' width=250/>
 </div>
 
