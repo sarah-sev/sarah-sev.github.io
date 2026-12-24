@@ -2,7 +2,7 @@
 title: "Spectrum, Entanglement, and Fermionization for
 Two Charges in One Dimension"
 permalink: /projects/ResearchSummer2026/
-excerpt: <img src='/images/chargeden.jpg' width=150/> Summer 2026 research.
+excerpt: <img src='/images/BigGreenTube.jpg' width=150/> Summer 2026 research.
 collection: projects
 ---
 

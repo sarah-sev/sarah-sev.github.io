@@ -1,11 +1,8 @@
 ---
-title: "Numerical Solutions to the Lorenz System"
-permalink: /projects/lorenz-system-expository-paper/
-excerpt: <img src='/files/LorenzAnimation4.gif' width=120/> Expository paper for Math 322 (ODEs) final project.
+title: "How does aerosol size mediate cloud droplet formation?"
+permalink: /projects/ResearchSummer2025/
+excerpt: <img src='/images/CODT.png' width=150/> Poster from summer 2025 research at Univeristy of Utah.
 collection: projects
 ---
 
-[Mathematica Notebook](https://github.com/sarah-sev/lorenz-numerical-solutions)
-
-<br/><embed src="/files/Numerical_Solutions_Lorenz_System.pdf" width="700" height="1000"
- type="application/pdf">
+<br/><img src='/images/Poster.png' width="900" />
